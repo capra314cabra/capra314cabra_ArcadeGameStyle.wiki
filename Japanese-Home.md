@@ -1,1 +1,1 @@
-# capra314cabra_ArcadeGameStyle Wiki へようこそ！
+capra314cabra_ArcadeGameStyle Wiki へようこそ！
